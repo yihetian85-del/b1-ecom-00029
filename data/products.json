@@ -1,0 +1,818 @@
+[
+  {
+    "id": "moss-candle",
+    "name": "苔原香氛蜡烛",
+    "subtitle": "雪松 · 苔藓 · 湿润泥土",
+    "categoryId": "scent",
+    "price": 128,
+    "originalPrice": 168,
+    "glyph": "烛",
+    "art": [
+      "#415a48",
+      "#a8b59a"
+    ],
+    "rating": 4.8,
+    "reviews": 126,
+    "sales": 860,
+    "description": "手工灌装的植物蜡香氛蜡烛，点燃后先是湿润苔藓，再慢慢展开雪松与一点点泥土气息。适合放在书桌或玄关。",
+    "details": [
+      "大豆植物蜡",
+      "约 45 小时燃烧",
+      "200g 玻璃杯",
+      "含棉质烛芯"
+    ],
+    "colors": [
+      {
+        "name": "苔绿",
+        "hex": "#5f7558"
+      },
+      {
+        "name": "雾白",
+        "hex": "#e7e0d2"
+      }
+    ],
+    "stock": 18
+  },
+  {
+    "id": "linen-throw",
+    "name": "燕麦色亚麻盖毯",
+    "subtitle": "水洗亚麻 · 轻盈透气",
+    "categoryId": "textile",
+    "price": 299,
+    "originalPrice": 399,
+    "glyph": "毯",
+    "art": [
+      "#c9b69b",
+      "#efe3d2"
+    ],
+    "rating": 4.9,
+    "reviews": 88,
+    "sales": 420,
+    "description": "预水洗亚麻让盖毯从第一次使用就柔软。燕麦色带有细微的天然纤维纹理，适合沙发小憩或夏夜薄盖。",
+    "details": [
+      "100% 亚麻",
+      "130 × 180 cm",
+      "预水洗处理",
+      "可机洗"
+    ],
+    "colors": [
+      {
+        "name": "燕麦",
+        "hex": "#d2bfa5"
+      },
+      {
+        "name": "雾蓝",
+        "hex": "#a7b4b8"
+      }
+    ],
+    "stock": 7
+  },
+  {
+    "id": "ceramic-mug",
+    "name": "手作陶杯",
+    "subtitle": "粗陶质感 · 每只略不相同",
+    "categoryId": "kitchen",
+    "price": 88,
+    "originalPrice": 108,
+    "glyph": "杯",
+    "art": [
+      "#b4795d",
+      "#e7c9b1"
+    ],
+    "rating": 4.7,
+    "reviews": 203,
+    "sales": 1240,
+    "description": "半手工拉坯的直筒陶杯，杯口保留细微的手作弧度。釉面偏哑光，适合咖啡、茶或一杯温水。",
+    "details": [
+      "容量 320ml",
+      "可进洗碗机",
+      "可进微波炉",
+      "手工制品存在细微差异"
+    ],
+    "colors": [
+      {
+        "name": "赤陶",
+        "hex": "#b4795d"
+      },
+      {
+        "name": "米白",
+        "hex": "#e7ddcb"
+      }
+    ],
+    "stock": 24
+  },
+  {
+    "id": "oak-tray",
+    "name": "白橡木托盘",
+    "subtitle": "整木切削 · 圆角打磨",
+    "categoryId": "kitchen",
+    "price": 159,
+    "originalPrice": 199,
+    "glyph": "盘",
+    "art": [
+      "#a98154",
+      "#dcc09a"
+    ],
+    "rating": 4.8,
+    "reviews": 64,
+    "sales": 310,
+    "description": "一块白橡木慢慢磨出的日常托盘，边缘做了圆角与浅槽。早餐、茶具和随手放下的钥匙，都能被好好接住。",
+    "details": [
+      "白橡木",
+      "38 × 24 cm",
+      "食品级木蜡油",
+      "不可浸泡"
+    ],
+    "colors": [
+      {
+        "name": "原木",
+        "hex": "#a98154"
+      },
+      {
+        "name": "烟熏",
+        "hex": "#7b6450"
+      }
+    ],
+    "stock": 6
+  },
+  {
+    "id": "woven-basket",
+    "name": "藤编收纳篮",
+    "subtitle": "手工交织 · 轻巧有型",
+    "categoryId": "storage",
+    "price": 168,
+    "originalPrice": 218,
+    "glyph": "篮",
+    "art": [
+      "#b49a69",
+      "#e4d5b7"
+    ],
+    "rating": 4.6,
+    "reviews": 51,
+    "sales": 280,
+    "description": "适合放在沙发边或书架旁的藤编收纳篮，装毛毯、杂志或孩子的玩具都不显得拥挤。两侧留有手拎提手。",
+    "details": [
+      "天然藤条",
+      "直径 34cm / 高 28cm",
+      "手工编织",
+      "保持干燥"
+    ],
+    "colors": [
+      {
+        "name": "浅藤",
+        "hex": "#cbb68a"
+      },
+      {
+        "name": "深藤",
+        "hex": "#8a7350"
+      }
+    ],
+    "stock": 3
+  },
+  {
+    "id": "paper-lamp",
+    "name": "云朵纸灯",
+    "subtitle": "柔光 · 手工纸罩",
+    "categoryId": "light",
+    "price": 239,
+    "originalPrice": 299,
+    "glyph": "灯",
+    "art": [
+      "#d5b36f",
+      "#f6e6bd"
+    ],
+    "rating": 4.9,
+    "reviews": 77,
+    "sales": 360,
+    "description": "手工纸罩让光线变得很轻，不会刺眼。适合床头、阅读角或餐边柜，给晚上留一块温柔的光。",
+    "details": [
+      "手工纸灯罩",
+      "LED 暖光 2700K",
+      "线长 1.8m",
+      "含开关"
+    ],
+    "colors": [
+      {
+        "name": "暖米",
+        "hex": "#e8d4a8"
+      },
+      {
+        "name": "月白",
+        "hex": "#f0ede2"
+      }
+    ],
+    "stock": 5
+  },
+  {
+    "id": "cedar-soap",
+    "name": "雪松手工皂",
+    "subtitle": "植物冷制 · 温和清洁",
+    "categoryId": "scent",
+    "price": 48,
+    "originalPrice": 58,
+    "glyph": "皂",
+    "art": [
+      "#6e7e5d",
+      "#d6d4bc"
+    ],
+    "rating": 4.7,
+    "reviews": 142,
+    "sales": 980,
+    "description": "冷制植物皂，保留天然甘油。清洁后不紧绷，带有淡淡的雪松木香，适合洗手或洁面。",
+    "details": [
+      "冷制植物皂",
+      "100g",
+      "含雪松精油",
+      "避免阳光直射"
+    ],
+    "colors": [
+      {
+        "name": "草木绿",
+        "hex": "#7d8b69"
+      },
+      {
+        "name": "米灰",
+        "hex": "#d6d0bd"
+      }
+    ],
+    "stock": 40
+  },
+  {
+    "id": "linen-cushion",
+    "name": "亚麻靠垫",
+    "subtitle": "可拆洗 · 低饱和色",
+    "categoryId": "textile",
+    "price": 129,
+    "originalPrice": 159,
+    "glyph": "靠",
+    "art": [
+      "#9b9f8e",
+      "#ddd8c7"
+    ],
+    "rating": 4.8,
+    "reviews": 96,
+    "sales": 610,
+    "description": "靠垫套使用水洗亚麻，颜色收得很淡。放在沙发或床头都能让空间安静下来。隐形拉链，便于拆洗。",
+    "details": [
+      "亚麻靠垫套",
+      "45 × 45cm",
+      "含内芯",
+      "可机洗（仅外套）"
+    ],
+    "colors": [
+      {
+        "name": "灰绿",
+        "hex": "#9b9f8e"
+      },
+      {
+        "name": "燕麦",
+        "hex": "#d2bfa5"
+      }
+    ],
+    "stock": 12
+  },
+  {
+    "id": "glass-vase",
+    "name": "手工玻璃花器",
+    "subtitle": "微气泡 · 自然吹制",
+    "categoryId": "kitchen",
+    "price": 188,
+    "originalPrice": 238,
+    "glyph": "器",
+    "art": [
+      "#8eaaa3",
+      "#e2e8df"
+    ],
+    "rating": 4.7,
+    "reviews": 43,
+    "sales": 210,
+    "description": "手工吹制玻璃带有细微气泡与不规则边缘，插入一两枝花就足够。也可以空置在窗边，让光穿过它。",
+    "details": [
+      "手工吹制玻璃",
+      "高 20cm",
+      "口径 8cm",
+      "不含花材"
+    ],
+    "colors": [
+      {
+        "name": "湖绿",
+        "hex": "#8eaaa3"
+      },
+      {
+        "name": "清透",
+        "hex": "#dce6e3"
+      }
+    ],
+    "stock": 2
+  },
+  {
+    "id": "pine-diffuser",
+    "name": "松木藤条香薰",
+    "subtitle": "雪松木 · 安静扩散",
+    "categoryId": "scent",
+    "price": 98,
+    "originalPrice": 128,
+    "glyph": "香",
+    "art": [
+      "#53624e",
+      "#d8d2b9"
+    ],
+    "rating": 4.8,
+    "reviews": 74,
+    "sales": 520,
+    "stock": 14,
+    "description": "以雪松与干燥苔藓为主的藤条香薰，气味不浓，适合放在玄关或书桌。藤条数量可调，扩香速度由你决定。",
+    "details": [
+      "120ml 玻璃瓶",
+      "天然藤条 8 根",
+      "持续约 8 周",
+      "避免阳光直射"
+    ],
+    "colors": [
+      {
+        "name": "松绿",
+        "hex": "#53624e"
+      },
+      {
+        "name": "浅蕨",
+        "hex": "#aeb79f"
+      }
+    ]
+  },
+  {
+    "id": "linen-mist",
+    "name": "亚麻织物喷雾",
+    "subtitle": "白苔 · 洁净气息",
+    "categoryId": "scent",
+    "price": 68,
+    "originalPrice": 88,
+    "glyph": "雾",
+    "art": [
+      "#8b9c99",
+      "#e7eee8"
+    ],
+    "rating": 4.7,
+    "reviews": 58,
+    "sales": 390,
+    "stock": 22,
+    "description": "用于窗帘、床品与收纳织物的清爽喷雾，香气很轻，不会压过家中原本的气味。",
+    "details": [
+      "150ml 喷雾瓶",
+      "白苔与鼠尾草香",
+      "可喷于织物表面",
+      "不可饮用"
+    ],
+    "colors": [
+      {
+        "name": "雾青",
+        "hex": "#8b9c99"
+      },
+      {
+        "name": "云白",
+        "hex": "#e7eee8"
+      }
+    ]
+  },
+  {
+    "id": "cotton-hamper",
+    "name": "棉麻脏衣篮",
+    "subtitle": "可折叠 · 透气棉麻",
+    "categoryId": "textile",
+    "price": 138,
+    "originalPrice": 168,
+    "glyph": "衣",
+    "art": [
+      "#c8b89b",
+      "#f0e8d9"
+    ],
+    "rating": 4.7,
+    "reviews": 45,
+    "sales": 270,
+    "stock": 10,
+    "description": "带盖棉麻脏衣篮，衬里可拆卸清洗。不用时可以折叠收进柜侧，适合小户型卧室或浴室。",
+    "details": [
+      "棉麻混纺",
+      "48L 容量",
+      "可折叠",
+      "内衬可拆洗"
+    ],
+    "colors": [
+      {
+        "name": "燕麦",
+        "hex": "#c8b89b"
+      },
+      {
+        "name": "灰褐",
+        "hex": "#9c9484"
+      }
+    ]
+  },
+  {
+    "id": "fold-bag",
+    "name": "可折叠收纳布袋",
+    "subtitle": "一袋多尺寸 · 随取随用",
+    "categoryId": "textile",
+    "price": 59,
+    "originalPrice": 79,
+    "glyph": "袋",
+    "art": [
+      "#a9b2a3",
+      "#e8e4d5"
+    ],
+    "rating": 4.6,
+    "reviews": 61,
+    "sales": 440,
+    "stock": 30,
+    "description": "一组三只不同尺寸的棉布收纳袋，适合分装杂物、旅行衣物或换季床品。袋口有抽绳。",
+    "details": [
+      "三只组",
+      "棉布/棉线",
+      "抽绳收口",
+      "机洗"
+    ],
+    "colors": [
+      {
+        "name": "苔绿",
+        "hex": "#a9b2a3"
+      },
+      {
+        "name": "米杏",
+        "hex": "#e4dbc7"
+      }
+    ]
+  },
+  {
+    "id": "glass-jars",
+    "name": "密封玻璃储物罐三件套",
+    "subtitle": "不同容量 · 看得见的整洁",
+    "categoryId": "kitchen",
+    "price": 149,
+    "originalPrice": 189,
+    "glyph": "罐",
+    "art": [
+      "#b3c9c2",
+      "#eef4ef"
+    ],
+    "rating": 4.8,
+    "reviews": 86,
+    "sales": 630,
+    "stock": 9,
+    "description": "三只不同高度的密封罐，适合咖啡豆、谷物与干货。竹木盖加硅胶圈，开合顺手。",
+    "details": [
+      "400ml / 800ml / 1200ml",
+      "高硼硅玻璃",
+      "竹木盖 + 硅胶密封",
+      "不可烤箱"
+    ],
+    "colors": [
+      {
+        "name": "清透",
+        "hex": "#b3c9c2"
+      },
+      {
+        "name": "湖影",
+        "hex": "#d9e8e3"
+      }
+    ]
+  },
+  {
+    "id": "dish-rack",
+    "name": "可叠放餐具沥水架",
+    "subtitle": "窄身 · 可拆卸接水盘",
+    "categoryId": "kitchen",
+    "price": 119,
+    "originalPrice": 149,
+    "glyph": "架",
+    "art": [
+      "#8a9c8e",
+      "#e6ece3"
+    ],
+    "rating": 4.7,
+    "reviews": 37,
+    "sales": 250,
+    "stock": 11,
+    "description": "适合小厨房的窄身沥水架，碗碟与杯具分区，接水盘可单独取出倒水。",
+    "details": [
+      "不锈钢骨架 + 硅胶",
+      "38 × 24 × 12cm",
+      "带可拆接水盘",
+      "承重约 8kg"
+    ],
+    "colors": [
+      {
+        "name": "雾绿",
+        "hex": "#8a9c8e"
+      },
+      {
+        "name": "银灰",
+        "hex": "#cbd1ce"
+      }
+    ]
+  },
+  {
+    "id": "drawer-box",
+    "name": "抽屉分隔收纳盒",
+    "subtitle": "自由组合 · 抽屉不再乱",
+    "categoryId": "storage",
+    "price": 79,
+    "originalPrice": 99,
+    "glyph": "盒",
+    "art": [
+      "#bd9a71",
+      "#f0deca"
+    ],
+    "rating": 4.7,
+    "reviews": 94,
+    "sales": 780,
+    "stock": 26,
+    "description": "四只一组的分隔盒，可并排或叠放，适配内衣、袜子、文具等小件物品。",
+    "details": [
+      "四只组",
+      "PP 材质",
+      "可水洗",
+      "单只 24 × 12 × 8cm"
+    ],
+    "colors": [
+      {
+        "name": "麦色",
+        "hex": "#bd9a71"
+      },
+      {
+        "name": "奶白",
+        "hex": "#f0deca"
+      }
+    ]
+  },
+  {
+    "id": "desk-rack",
+    "name": "桌面多层收纳架",
+    "subtitle": "把常用物品收回视线里",
+    "categoryId": "storage",
+    "price": 129,
+    "originalPrice": 159,
+    "glyph": "桌",
+    "art": [
+      "#9b8063",
+      "#dcc8ae"
+    ],
+    "rating": 4.8,
+    "reviews": 52,
+    "sales": 320,
+    "stock": 15,
+    "description": "三层木质桌面架，上层放书，中层放文具，下层放充电线与便签。也让工作台面看起来更轻。",
+    "details": [
+      "白橡木",
+      "48 × 20 × 35cm",
+      "三层结构",
+      "需自行组装"
+    ],
+    "colors": [
+      {
+        "name": "原木",
+        "hex": "#9b8063"
+      },
+      {
+        "name": "胡桃",
+        "hex": "#755c48"
+      }
+    ]
+  },
+  {
+    "id": "underbed-box",
+    "name": "床底收纳箱",
+    "subtitle": "带滑轮 · 防尘密封",
+    "categoryId": "storage",
+    "price": 169,
+    "originalPrice": 209,
+    "glyph": "箱",
+    "art": [
+      "#a9b4b9",
+      "#e4e9ea"
+    ],
+    "rating": 4.7,
+    "reviews": 34,
+    "sales": 190,
+    "stock": 8,
+    "description": "扁平的床底收纳箱，带滑轮和密封盖，适合放换季被褥与衣物。前侧有拉手，拉出省力。",
+    "details": [
+      "80L",
+      "PP 材质",
+      "带滑轮",
+      "可叠放"
+    ],
+    "colors": [
+      {
+        "name": "雾蓝",
+        "hex": "#a9b4b9"
+      },
+      {
+        "name": "灰白",
+        "hex": "#d9dede"
+      }
+    ]
+  },
+  {
+    "id": "door-hooks",
+    "name": "门后挂钩排",
+    "subtitle": "免打孔 · 不占墙面",
+    "categoryId": "storage",
+    "price": 49,
+    "originalPrice": 69,
+    "glyph": "钩",
+    "art": [
+      "#8d8c7c",
+      "#e1ddcb"
+    ],
+    "rating": 4.6,
+    "reviews": 110,
+    "sales": 920,
+    "stock": 35,
+    "description": "挂在门背的六钩排架，适合外套、包袋与浴室毛巾。厚度适配常见室内门。",
+    "details": [
+      "六钩",
+      "碳钢 + 防滑垫",
+      "宽约 44cm",
+      "适合 3.5–4.5cm 门板"
+    ],
+    "colors": [
+      {
+        "name": "炭灰",
+        "hex": "#8d8c7c"
+      },
+      {
+        "name": "奶白",
+        "hex": "#e1ddcb"
+      }
+    ]
+  },
+  {
+    "id": "travel-pouches",
+    "name": "旅行收纳袋六件套",
+    "subtitle": "衣物分区 · 箱内有序",
+    "categoryId": "storage",
+    "price": 89,
+    "originalPrice": 119,
+    "glyph": "囊",
+    "art": [
+      "#72888f",
+      "#c7d9dd"
+    ],
+    "rating": 4.8,
+    "reviews": 73,
+    "sales": 560,
+    "stock": 17,
+    "description": "六只不同尺寸的旅行收纳袋，衣物、鞋履、洗护与线材各有位置。带防水里料和提手。",
+    "details": [
+      "六件套",
+      "防泼水尼龙",
+      "网面透气",
+      "可压缩"
+    ],
+    "colors": [
+      {
+        "name": "雾蓝",
+        "hex": "#72888f"
+      },
+      {
+        "name": "浅灰",
+        "hex": "#c7d9dd"
+      }
+    ]
+  },
+  {
+    "id": "folding-stool",
+    "name": "可折叠收纳凳",
+    "subtitle": "坐凳与收纳二合一",
+    "categoryId": "storage",
+    "price": 199,
+    "originalPrice": 259,
+    "glyph": "凳",
+    "art": [
+      "#a78663",
+      "#e3d0b7"
+    ],
+    "rating": 4.7,
+    "reviews": 29,
+    "sales": 150,
+    "stock": 2,
+    "description": "可以坐、也可以打开收纳的折叠凳，适合玄关换鞋或临时加座。不用时折起靠墙。",
+    "details": [
+      "展开 38 × 38 × 42cm",
+      "承重 120kg",
+      "可折叠",
+      "布艺外罩可拆洗"
+    ],
+    "colors": [
+      {
+        "name": "亚麻",
+        "hex": "#a78663"
+      },
+      {
+        "name": "深棕",
+        "hex": "#7e634a"
+      }
+    ]
+  },
+  {
+    "id": "night-light",
+    "name": "充电式小夜灯",
+    "subtitle": "柔光 · 磁吸可取下",
+    "categoryId": "light",
+    "price": 79,
+    "originalPrice": 109,
+    "glyph": "夜",
+    "art": [
+      "#d9b56e",
+      "#f8e9c5"
+    ],
+    "rating": 4.7,
+    "reviews": 66,
+    "sales": 470,
+    "stock": 20,
+    "description": "可充电的磁吸小夜灯，三档亮度，夜里起身不用开大灯。也适合放在衣柜或走廊。",
+    "details": [
+      "USB-C 充电",
+      "三档亮度",
+      "磁吸底座",
+      "续航约 30 小时"
+    ],
+    "colors": [
+      {
+        "name": "暖黄",
+        "hex": "#d9b56e"
+      },
+      {
+        "name": "乳白",
+        "hex": "#f0e7d2"
+      }
+    ]
+  },
+  {
+    "id": "clip-lamp",
+    "name": "夹式阅读灯",
+    "subtitle": "不占桌面 · 暖光护眼",
+    "categoryId": "light",
+    "price": 69,
+    "originalPrice": 89,
+    "glyph": "读",
+    "art": [
+      "#b9a279",
+      "#f3e7c9"
+    ],
+    "rating": 4.6,
+    "reviews": 48,
+    "sales": 300,
+    "stock": 13,
+    "description": "夹在床头或书边的阅读灯，灯头角度可调。光线集中，不打扰旁边的人。",
+    "details": [
+      "暖白 3000K",
+      "USB 供电",
+      "灯头可调",
+      "最大夹持 4cm"
+    ],
+    "colors": [
+      {
+        "name": "奶黄",
+        "hex": "#b9a279"
+      },
+      {
+        "name": "米白",
+        "hex": "#f3e7c9"
+      }
+    ]
+  },
+  {
+    "id": "wax-lamp",
+    "name": "木座香薰融蜡灯",
+    "subtitle": "不点燃 · 把香慢慢烘出来",
+    "categoryId": "light",
+    "price": 159,
+    "originalPrice": 199,
+    "glyph": "烛",
+    "art": [
+      "#957652",
+      "#ead5ae"
+    ],
+    "rating": 4.8,
+    "reviews": 39,
+    "sales": 230,
+    "stock": 6,
+    "description": "用暖光加热香薰蜡烛的木座融蜡灯，无明火更安心。适合睡前放在床头柜。",
+    "details": [
+      "实木底座",
+      "调光开关",
+      "适配 200g 以下蜡烛",
+      "含 1 只暖光灯泡"
+    ],
+    "colors": [
+      {
+        "name": "原木",
+        "hex": "#957652"
+      },
+      {
+        "name": "深木",
+        "hex": "#72543d"
+      }
+    ]
+  }
+]

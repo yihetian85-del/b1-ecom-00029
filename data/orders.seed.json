@@ -1,0 +1,63 @@
+[
+  {
+    "id": "MX-20261220-001",
+    "items": [
+      {
+        "productId": "moss-candle",
+        "name": "苔原香氛蜡烛",
+        "color": "苔绿",
+        "price": 128,
+        "qty": 1,
+        "glyph": "烛",
+        "art": ["#415a48", "#a8b59a"]
+      }
+    ],
+    "subtotal": 128,
+    "shipping": 12,
+    "discount": 0,
+    "total": 140,
+    "promoCodes": [],
+    "status": "已发货",
+    "createdAt": "2026-12-20T09:20:00.000Z",
+    "timeline": [
+      { "status": "待发货", "at": "2026-12-20T09:20:00.000Z" },
+      { "status": "已发货", "at": "2026-12-20T14:05:00.000Z" }
+    ],
+    "customer": {
+      "name": "许知夏",
+      "phone": "13800000000",
+      "address": "杭州市西湖区木序路 9 号 3 单元 602"
+    }
+  },
+  {
+    "id": "MX-20261215-002",
+    "items": [
+      {
+        "productId": "linen-throw",
+        "name": "燕麦色亚麻盖毯",
+        "color": "燕麦",
+        "price": 299,
+        "qty": 1,
+        "glyph": "毯",
+        "art": ["#c9b69b", "#efe3d2"]
+      }
+    ],
+    "subtotal": 299,
+    "shipping": 0,
+    "discount": 10,
+    "total": 289,
+    "promoCodes": ["MUXU10"],
+    "status": "已完成",
+    "createdAt": "2026-12-15T11:10:00.000Z",
+    "timeline": [
+      { "status": "待发货", "at": "2026-12-15T11:10:00.000Z" },
+      { "status": "已发货", "at": "2026-12-15T16:30:00.000Z" },
+      { "status": "已完成", "at": "2026-12-18T10:12:00.000Z" }
+    ],
+    "customer": {
+      "name": "许知夏",
+      "phone": "13800000000",
+      "address": "杭州市西湖区木序路 9 号 3 单元 602"
+    }
+  }
+]

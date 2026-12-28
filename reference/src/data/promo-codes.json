@@ -1,0 +1,11 @@
+{
+  "MUXU10": {
+    "label": "新客立减 ¥10",
+    "amount": 10
+  },
+  "MUXU20": {
+    "label": "满 ¥299 立减 ¥20",
+    "amount": 20,
+    "minSubtotal": 299
+  }
+}

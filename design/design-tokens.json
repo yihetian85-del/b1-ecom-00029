@@ -1,0 +1,77 @@
+{
+  "package": "B1-ECOM-00029",
+  "brand": {
+    "name": "木序家居",
+    "english": "MUXU HOME",
+    "note": "虚构家居品牌，仅用于设计基准题"
+  },
+  "colors": {
+    "ink": "#2b2a24",
+    "inkSoft": "#514c42",
+    "muted": "#857d6f",
+    "paper": "#f6f0e6",
+    "cream": "#fbf8f2",
+    "surface": "#fffdf9",
+    "olive": "#3f5a45",
+    "oliveDark": "#2d4233",
+    "oliveSoft": "#e3eadf",
+    "clay": "#b86445",
+    "claySoft": "#f0d7c9",
+    "sand": "#e9dfcf",
+    "line": "#e2d6c4",
+    "lineStrong": "#cfbda5",
+    "gold": "#aa8447"
+  },
+  "typography": {
+    "display": "\"Songti SC\", \"Noto Serif SC\", Georgia, serif",
+    "body": "\"Avenir Next\", \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif",
+    "mono": "\"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+    "hero": { "size": "clamp(44px, 5.8vw, 78px)", "weight": 600, "lineHeight": 1.13, "tracking": "-0.05em" },
+    "section": { "size": "clamp(30px, 3.5vw, 44px)", "weight": 600, "lineHeight": 1.2 },
+    "productCard": { "size": 21, "weight": 600 },
+    "eyebrow": { "size": 11, "weight": 800, "tracking": "0.18em" }
+  },
+  "spacing": [4, 8, 10, 12, 14, 16, 18, 20, 22, 24, 28, 30, 34, 40, 48, 60, 90],
+  "radii": { "sm": 10, "md": 14, "lg": 22, "xl": 30, "pill": 999 },
+  "breakpoints": {
+    "wide": 1040,
+    "mobile": 720,
+    "compactViewport": 390,
+    "container": 1200
+  },
+  "shadows": {
+    "soft": "0 10px 32px rgba(72, 55, 31, 0.07)",
+    "default": "0 28px 70px rgba(72, 55, 31, 0.12)"
+  },
+  "components": {
+    "productArt": {
+      "note": "商品视觉由渐变和字符构成，不使用外部图片",
+      "aspect": "4 / 3",
+      "shape": "圆形轮廓",
+      "glyph": "白色半透明大字符"
+    },
+    "buttonPrimary": { "background": "#3f5a45", "text": "#ffffff", "radius": 999 },
+    "navActive": { "background": "#3f5a45", "text": "#ffffff", "radius": 999 },
+    "modal": { "radius": 24, "maxWidth": 820 },
+    "cartDrawer": { "width": 450, "side": "right" },
+    "miniToggle": { "border": "#e2d6c4", "background": "#fbf8f2", "activeBackground": "#e3eadf", "radius": 999 },
+    "stockBadge": { "normal": "#4f6b50", "low": "#b86445" },
+    "compareBar": { "position": "fixed bottom", "maxWidth": 960, "radius": 18 },
+    "checkoutSteps": { "count": 3, "current": "#e3eadf", "done": "#3f5a45", "radius": 12 }
+  },
+  "content": {
+    "currentUser": "许知夏",
+    "productCount": 24,
+    "categoryCount": 5,
+    "screenCount": 8,
+    "shippingThreshold": 199,
+    "flatShipping": 12,
+    "promoCodes": {
+      "MUXU10": { "label": "新客立减 ¥10", "amount": 10 },
+      "MUXU20": { "label": "满 ¥299 立减 ¥20", "amount": 20, "minSubtotal": 299 }
+    },
+    "lowStockThreshold": 5,
+    "compareMax": 3,
+    "orderStatuses": ["待发货", "已发货", "已完成", "退货申请中"]
+  }
+}
